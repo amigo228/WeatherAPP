@@ -1,0 +1,150 @@
+.card-details-section {
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+
+  h3 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  .metadata-wrapper {
+    padding: 50px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: 1px solid #7D7878;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 50px;
+
+    .metadata-wrapper-item:first-child {
+      h2 {
+        font-size: 35px;
+        margin-bottom: 25px;
+      }
+    }
+
+    .metadata-wrapper-item:last-child {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+
+      span {
+        text-align: right;
+        font-size: 25px;
+        font-weight: 500;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .metadata-wrapper {
+      padding: 20px;
+      flex-direction: column;
+      align-items: center;
+      max-width: 100%;
+      margin-bottom: 30px;
+
+      .metadata-wrapper-item:first-child {
+        h2 {
+          font-size: 25px;
+          margin-bottom: 15px;
+        }
+      }
+
+      .metadata-wrapper-item:last-child {
+        width: 100%;
+        align-items: center;
+
+        span {
+          text-align: center;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+
+  .details-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 23px;
+    background-color: rgba(125, 120, 120, 0.1);
+    border-radius: 10px;
+    border: 1px solid #7D7878;
+    width: 100%;
+    max-width: 900px;
+    justify-content: center;
+
+    li {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: center;
+      width: 100%;
+      max-width: 130px;
+      height: 120px;
+      border-radius: 10px;
+
+      span {
+        font-weight: 500;
+
+        &:first-child {
+          color: #7D7878;
+          font-size: 18px;
+        }
+
+        &:last-child {
+          color: #F5F5F5;
+          font-size: 22px;
+        }
+      }
+    }
+  }
+
+}
+
+.weather-info {
+  span {
+    &:first-child {
+      color: #FFA34E;
+      font-size: 80px;
+      font-weight: bold;
+    }
+
+    &:last-child {
+      font-size: 25px;
+      font-weight: 500;
+    }
+  }
+}
+
+.not-found {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+
+  .weather-info {
+    text-align: center;
+    margin-bottom: 10px;
+    span {
+      &:first-child {
+        font-size: 25px;
+      }
+
+      &:last-child {
+        font-size: 18px;
+      }
+    }
+  }
+}

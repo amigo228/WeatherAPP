@@ -1,0 +1,21 @@
+.cities-list-section {
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+
+  h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .cities-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+}
